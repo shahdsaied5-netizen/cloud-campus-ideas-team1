@@ -25,3 +25,12 @@ Students in each section receive lecture slides, lab sheets and past exams throu
 - Nothing gets lost: every file stays in one place instead of scrolling back through a WhatsApp group.
 - Saves phone storage, because students open files from the link instead of downloading them again and again.
 - Everyone studies from the same latest version, so no one prepares from an old sheet.
+
+## Weekly Folder Organization Guidelines
+
+To keep course materials organized:
+
+- Create a separate folder for each week.
+- Upload lecture files into the correct weekly folder.
+- Use clear and descriptive file names.
+- Keep all course materials organized and easy to find.
