@@ -18,4 +18,10 @@ Students in each section receive lecture slides, lab sheets and past exams throu
 
 - MIS students at the Faculty of Commerce, Alexandria University.
 - Course file keepers and section representatives who upload the material.
-- Doctors and teaching assistants who want one link to share instead of many WhatsApp files.# cloud-campus-ideas-team1
+- Doctors and teaching assistants who want one link to share instead of many WhatsApp files.
+
+## Benefits
+
+- Nothing gets lost: every file stays in one place instead of scrolling back through a WhatsApp group.
+- Saves phone storage, because students open files from the link instead of downloading them again and again.
+- Everyone studies from the same latest version, so no one prepares from an old sheet.
